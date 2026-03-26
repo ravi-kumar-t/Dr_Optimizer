@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<style>
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px;
+    color: #333;
+}
+
+.header {
+    text-align: center;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.contact {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom: 2px solid #444;
+    margin-bottom: 8px;
+}
+
+.item {
+    margin-bottom: 8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<div class="name">{{ name }}</div>
+<div class="contact">{{ contact }}</div>
+</div>
+
+<div class="section">
+<div class="section-title">Summary</div>
+<div class="item">{{ summary }}</div>
+</div>
+
+<div class="section">
+<div class="section-title">Skills</div>
+<div class="item">{{ skills }}</div>
+</div>
+
+<div class="section">
+<div class="section-title">Projects</div>
+<div class="item">{{ projects }}</div>
+</div>
+
+<div class="section">
+<div class="section-title">Education</div>
+<div class="item">{{ education }}</div>
+</div>
+
+</body>
+</html>
